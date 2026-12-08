@@ -45,12 +45,12 @@ A beautiful, feature-rich Plants App built with Flutter and Dart. Browse, favori
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/flutter-plants-app.git
+   git clone https://github.com/Muhammad-Usman55/Plant-Flutter-App.git
    ```
 
 2. Navigate to the project directory
    ```bash
-   cd flutter-plants-app
+   cd Plant-Flutter-App
    ```
 
 3. Install dependencies
@@ -112,3 +112,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 This project is open source and available under the [MIT License](LICENSE).
 
 
+
+
+## Development notes
+
+The repository contains Android project files. Support for other platforms requires the corresponding Flutter platform setup and has not been independently tested. Run `flutter analyze` and `flutter test` in your local environment. Keep signing keys, local Android settings, and crash logs out of version control.
